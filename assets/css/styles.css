@@ -3145,3 +3145,23 @@ main p a:not([class*="btn"]):not([class*="pill"]):focus-visible,
 main li a:not([class*="btn"]):not([class*="pill"]):hover,
 main li a:not([class*="btn"]):not([class*="pill"]):focus-visible { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
 .approach-pick { scroll-margin-top: calc(var(--hdr, 80px) + 24px); }
+
+/* ============================================================
+   THREE SERVICES (Nov 25): group programs parked during SDRC
+   vendorization. Homepage cards and Approach polaroids in a row.
+   ============================================================ */
+@media (min-width: 1100px) {
+  .bp-ways__inner { max-width: 1240px; }
+  .bp-offer__grid--three { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 701px) and (max-width: 1099px) {
+  .bp-offer__grid--three { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
+}
+.approach-pick--three { grid-template-columns: repeat(3, minmax(0, 300px)); gap: 40px clamp(20px, 3vw, 56px); }
+.approach-pick--three .approach-pick__item .bp-polaroid { width: 100%; max-width: 300px; }
+.approach-pick--three .approach-pick__item--3 { transform: rotate(-1.5deg); }
+.approach-pick--three .approach-pick__item--3:hover, .approach-pick--three .approach-pick__item--3:focus-visible { transform: rotate(0) scale(1.03); }
+@media (max-width: 700px) {
+  .approach-pick--three { grid-template-columns: minmax(0, 280px); gap: 32px; }
+  .approach-pick--three .approach-pick__item .bp-polaroid__caption { font-size: 19px; height: 64px; }
+}

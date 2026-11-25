@@ -59,3 +59,5 @@ dot of the i) should replace the current header logo for now.
 - LINKS (Ellis, Nov 23 2026): never underline links at rest, anywhere on the site. Links inside sentences are bold teal (#1C5854) so they differ from body text by more than color (keeps the WCAG 2.2 AA claim); underline only on hover or keyboard focus. Current page in the menu: bold teal, no underline. Rule lives at the end of styles.css ("LINKS WITHOUT UNDERLINES").
 
 - ABOUT HERO PHOTO (Nov 24 2026): before launch, get the boy's parents' written permission for hero-about-ellis-faded.jpg and retouch the name "MAX" off his painting (Ellis placed it "for now").
+
+- GROUP PROGRAMS PARKED (Nov 25 2026, during SDRC vendorization): the Belonging card (index.html) and the Group programs polaroid + section (approach.html) sit inside <!-- PARKED ... /PARKED --> comments. To restore: remove the markers, change "three approaches" back to "four", and drop the --three classes (bp-offer__grid--three, approach-pick--three). PEERS credentials still belong on the About page.
