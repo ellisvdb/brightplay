@@ -28,8 +28,7 @@ dot of the i) should replace the current header logo for now.
 
 ## House rules for copy
 - US English spelling. No em-dashes. Never use the phrase "young children".
-- Theraplay wording: "based on Theraplay® principles" (Ellis is under supervision,
-  not yet certified), with the Theraplay Institute service-mark footnote.
+- Theraplay wording (updated Nov 22 2026): "Theraplay® Informed Practice" (the Institute's own term); Ellis "is completing the Theraplay® certification practicum under a Certified Theraplay® Supervisor." Project ImPACT: "trained in," never "certified," until Anna Dvortcsak certifies her.
 - No HIPAA/BAA claims until her tools are actually set up for it.
 
 - Never delete photos or the three-polaroid section (content:offset, below "What working together can look like") from the homepage. Ellis may change the photos and captions inside the polaroids, and may prune text boxes, but the polaroid section stays unless she explicitly says to remove it.
