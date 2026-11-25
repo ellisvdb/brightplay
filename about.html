@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" style="--heroAR: 0.75">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -42,12 +42,27 @@
   </header>
   <!-- /shell:header -->
 
-  <main id="main">
+  <!-- ABOUT HERO (Nov 24): mirrors the homepage hero; tall photo, so --heroAR is set on <html>.
+       BEFORE LAUNCH: written parental permission for this photo, and retouch the name "MAX" off the painting. -->
+  <section class="hero-parallax" aria-label="About Ellis">
+    <img class="hero-parallax__img"
+         src="assets/images/photos/hero-about-ellis-faded.jpg"
+         alt="Ellis kneels beside a laughing boy; both wear felt mustaches, and he wears a beret and holds up his framed painting."
+         width="1086" height="1448" />
+    <div class="hero-parallax__overlay photo-scrim"></div>
+    <div class="hero-parallax__content">
+      <h1 class="hero-parallax__title on-photo__title"><span class="hero-line">Serious</span> <span class="hero-line">about</span> <span class="hero-line">play.</span></h1>
+      <p class="hero-parallax__sub on-photo__sub">Ellis van den Boogaard pairs years of specialized training with a rare gift: making every child feel like the most interesting person in the room.</p>
+      <p class="hero-parallax__cta"><a class="btn btn--primary btn--on-photo" href="contact.html">Book an introduction</a></p>
+    </div>
+  </section>
+
+  <main id="main" class="has-parallax-hero">
     <!-- content:intro -->
     <section class="section">
       <div class="container">
         <p class="eyebrow">About</p>
-        <h1>Hi, I'm Ellis</h1>
+        <h2>Hi, I'm Ellis</h2>
         <p class="lede">Early childhood coaching in San Diego. Dutch-American. Two decades of editing scientific work — and the last fourteen years figuring out, with families, what actually helps a kid grow.</p>
       </div>
     </section>
