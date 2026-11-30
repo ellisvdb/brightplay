@@ -3165,3 +3165,12 @@ main li a:not([class*="btn"]):not([class*="pill"]):focus-visible { text-decorati
   .approach-pick--three { grid-template-columns: minmax(0, 280px); gap: 32px; }
   .approach-pick--three .approach-pick__item .bp-polaroid__caption { font-size: 19px; height: 64px; }
 }
+
+/* Approach polaroids one fifth bigger (Nov 30): 300px becomes 360px. */
+.approach-pick--three { grid-template-columns: repeat(3, minmax(0, 360px)); }
+.approach-pick--three .approach-pick__item .bp-polaroid { max-width: 360px; }
+.approach-pick--three .approach-pick__item .bp-polaroid__caption { font-size: 24px; height: 84px; }
+@media (max-width: 700px) {
+  .approach-pick--three { grid-template-columns: minmax(0, 336px); }
+  .approach-pick--three .approach-pick__item .bp-polaroid__caption { font-size: 21px; height: 70px; }
+}
