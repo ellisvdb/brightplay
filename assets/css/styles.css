@@ -3175,6 +3175,4 @@ main li a:not([class*="btn"]):not([class*="pill"]):focus-visible { text-decorati
   .approach-pick--three .approach-pick__item .bp-polaroid__caption { font-size: 21px; height: 70px; }
 }
 
-/* Approach polaroids show the wider scene (Nov 30): landscape 3:2 photos, no zooming in. */
-.approach-pick .bp-polaroid__photo { aspect-ratio: 3 / 2; }
-.approach-pick .bp-polaroid__photo img { object-position: 50% 50%; }
+/* Approach polaroids stay classic square Polaroid proportions (Nov 30). */
