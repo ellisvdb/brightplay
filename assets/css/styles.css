@@ -3065,7 +3065,7 @@ main > section > .container > :last-child { margin-bottom: 0 !important; }
 .bp-foot3 .bp-foot__contact { display: block; line-height: 1.5; }
 .bp-foot3 .bp-foot__contact strong { font-weight: 400; }
 .bp-foot3__sig { display: flex; justify-content: center; margin-top: clamp(40px, 5vw, 64px); }
-.bp-foot3__sig .bp-sig { margin: 0; font-size: 1.5rem; font-weight: 700; padding-right: .6em; }
+.bp-foot3__sig .bp-sig { margin: 0; font-size: clamp(1.75rem, 1.25rem + 1.3vw, 2.125rem); font-weight: 700; padding-right: .6em; }
 @media (max-width: 760px) {
   .bp-foot3 { grid-template-columns: 1fr; }
   .bp-foot3__sig { justify-content: flex-start; }
