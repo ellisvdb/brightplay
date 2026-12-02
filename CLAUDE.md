@@ -60,3 +60,5 @@ dot of the i) should replace the current header logo for now.
 - ABOUT HERO PHOTO (Nov 24 2026): before launch, get the boy's parents' written permission for hero-about-ellis-faded.jpg and retouch the name "MAX" off his painting (Ellis placed it "for now").
 
 - GROUP PROGRAMS PARKED (Nov 25 2026, during SDRC vendorization): the Belonging card (index.html) and the Group programs polaroid + section (approach.html) sit inside <!-- PARKED ... /PARKED --> comments. To restore: remove the markers, change "three approaches" back to "four", and drop the --three classes (bp-offer__grid--three, approach-pick--three). PEERS credentials still belong on the About page.
+
+- Phone: the BrightPlay office number (619) 389-7608 (tel:+16193897608) is the ONLY phone number on the site and in any BrightPlay document. Never use Ellis's personal or Google Voice number.
