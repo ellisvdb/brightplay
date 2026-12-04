@@ -3211,3 +3211,29 @@ main .approach-section.ap .container > p.ap__cred { margin: 40px 0 0; padding-to
 @media (max-width: 860px) { .ap-glance, .ap__cols { grid-template-columns: 1fr; } .ap-glance > div + div { border-left: 0; border-top: 1px solid rgba(28,88,84,.15); } .ap-tiles { grid-template-columns: 1fr; } }
 
 .ap__cred a { white-space: nowrap; }
+
+/* ===== Approach v4 (Dec 3): body lines, research row, company, Good to know, phone polaroids, sticky CTA ===== */
+main .approach-section.ap .container > p.ap__body { font-size: 1.125rem; line-height: 1.65; color: var(--color-text); max-width: 46rem; margin: -14px 0 36px; }
+main .approach-section.ap .container > p.ap__lede + p.ap__body { margin-top: -14px; }
+main .approach-section.ap .container > p.ap__cred.ap__who { margin-top: 10px; padding-top: 0; border-top: 0; }
+main .approach-section.ap .container > p.ap__research strong { display: block; font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #BA4A22; margin-bottom: 4px; }
+.ap-company .ap__body, .ap-know .ap__title { margin-top: 0; }
+main .approach-section.ap-company .container > p.ap__body { margin: 18px 0 0; }
+.ap-know__item { border-top: 1px solid rgba(44,49,53,.12); }
+.ap-know__item:last-of-type { border-bottom: 1px solid rgba(44,49,53,.12); }
+.ap-know__item summary { list-style: none; cursor: pointer; padding: 18px 40px 18px 0; position: relative; font-family: var(--font-display); font-size: 1.25rem; font-weight: 500; color: var(--teal-card); }
+.ap-know__item summary::-webkit-details-marker { display: none; }
+.ap-know__item summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-family: var(--font-body, inherit); font-size: 1.6rem; font-weight: 400; color: #1C5854; }
+.ap-know__item[open] summary::after { content: "\2212"; }
+.ap-know__item summary:focus-visible { outline: 2px solid #1C5854; outline-offset: 4px; }
+main .ap-know__item p { margin: 0 0 20px; max-width: 46rem; font-size: 1.0625rem; line-height: 1.65; }
+.ap-know .ap__title { margin-bottom: 18px !important; }
+.ap-sticky { display: none; }
+@media (max-width: 640px) {
+  .approach-pick--three { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .approach-pick--three .bp-polaroid { padding: 6px 6px 0 !important; }
+  .approach-pick--three .bp-polaroid__caption { font-size: 13px !important; line-height: 1.2 !important; padding: 8px 2px 10px !important; min-height: 3.6em; display: flex; align-items: center; justify-content: center; text-align: center; }
+  .ap-sticky { display: block; position: fixed; left: 20px; right: 20px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; text-align: center; font-size: 16px; padding: 12px 20px; box-shadow: 0 6px 18px rgba(0,0,0,.16); opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .25s ease, transform .25s ease; }
+  .ap-sticky.is-on { opacity: 1; transform: none; pointer-events: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .ap-sticky { transition: none; } }
