@@ -3237,3 +3237,31 @@ main .ap-know__item p { margin: 0 0 20px; max-width: 46rem; font-size: 1.0625rem
   .ap-sticky.is-on { opacity: 1; transform: none; pointer-events: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .ap-sticky { transition: none; } }
+
+/* ===== About v2 (Dec 3): rebuilt in the Approach design language ===== */
+main .about-intro .container > p.ap__lede { margin: 24px 0 22px; }
+main .about-intro .container > p.ap__body { margin: 0 0 20px; }
+main .approach-section.ap.about-intro .container > p.ap__body.about-intro__pull { font-family: var(--font-display); font-style: italic; font-size: clamp(1.25rem, 1.1rem + .5vw, 1.5rem); line-height: 1.5; color: #1C5854; border-left: 3px solid #E2B43C; padding-left: 22px; margin: 32px 0; }
+.about-intro .ap-glance { margin: 48px 0 0; }
+@media (min-width: 1081px) { .ap-glance--four { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 1080px) and (min-width: 861px) {
+  .ap-glance--four { grid-template-columns: 1fr 1fr; }
+  .ap-glance--four > div + div { border-left: 0; }
+  .ap-glance--four > div:nth-child(even) { border-left: 1px solid rgba(28,88,84,.15); }
+  .ap-glance--four > div:nth-child(n+3) { border-top: 1px solid rgba(28,88,84,.15); }
+}
+.about-train { margin-top: 36px; }
+.about-train strong { margin-bottom: 8px; }
+.about-train span { display: block; line-height: 1.45; }
+.about-train span + span { margin-top: 6px; }
+.about-quotes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 36px); margin-top: 36px; }
+.about-quote { position: relative; margin: 0; background: #fff; border-radius: 16px; padding: 40px 36px 30px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 22px rgba(28,88,84,.07); }
+.about-quote::before { content: ""; position: absolute; top: 22px; right: 24px; width: 22px; height: 22px; transform: rotate(45deg) scale(1.1); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E2B43C' d='M23.25 0.75 C14.84 9.95 14.20 13.71 23.25 23.25 C13.57 14.35 10.04 14.93 0.75 23.25 C9.07 13.96 9.65 10.43 0.75 0.75 C10.29 9.80 14.05 9.16 23.25 0.75Z'/%3E%3C/svg%3E") center/contain no-repeat; }
+.about-quote blockquote { margin: 0; }
+.about-quote blockquote p { font-family: var(--font-display); font-size: clamp(1.6rem, 1.2rem + 1.1vw, 2.25rem); line-height: 1.25; color: #1C5854; margin: 0; max-width: none; }
+.about-quote figcaption { margin-top: 18px; font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #BA4A22; }
+.about-personal .container { max-width: 44rem; text-align: center; }
+.about-personal .container::before { content: ""; display: block; width: 26px; height: 26px; margin: 0 auto 28px; transform: rotate(45deg) scale(1.1); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E2B43C' d='M23.25 0.75 C14.84 9.95 14.20 13.71 23.25 23.25 C13.57 14.35 10.04 14.93 0.75 23.25 C9.07 13.96 9.65 10.43 0.75 0.75 C10.29 9.80 14.05 9.16 23.25 0.75Z'/%3E%3C/svg%3E") center/contain no-repeat; }
+.about-personal p { font-size: 1.1875rem; line-height: 1.7; color: var(--color-text); margin: 0 auto; }
+.about-personal p.about-personal__last { font-family: var(--font-display); font-style: italic; font-size: clamp(1.35rem, 1.15rem + .6vw, 1.65rem); line-height: 1.4; color: #1C5854; margin-top: 24px; }
+@media (max-width: 860px) { .about-quotes { grid-template-columns: 1fr; } .about-quote { padding: 34px 26px 24px; } }

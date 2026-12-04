@@ -29,6 +29,7 @@ dot of the i) should replace the current header logo for now.
 ## House rules for copy
 - US English spelling. No em-dashes. Never use the phrase "young children".
 - Theraplay wording (updated Nov 22 2026): "Theraplay® Informed Practice" (the Institute's own term); credential line (Dec 3 2026): Ellis "has completed Level One Theraplay® & MIM training and Group Theraplay® training and is working toward certification as a Foundational Theraplay® Practitioner under a Certified Theraplay® Supervisor" (non-licensed practitioners can only reach Foundational; never imply full certification). Project ImPACT line: "A regional center early intervention provider then supervised her work with families and approved her to deliver the program across San Diego County." Avoid "clinical" for her work. Project ImPACT: "trained in," never "certified," until Anna Dvortcsak certifies her.
+- PECS (Dec 3 2026): "PECS®" may appear only as training on the About page ("PECS® Level 1 and Level 2 trained"), never to describe a service. About page: no ABA, ADOS-2, EFT, SDRC caseloads, or named former employers. Ellis is a "Dutch import," not "Dutch-American." Nickname: "Pied Piper" only (Mary Poppins dropped).
 - No HIPAA/BAA claims until her tools are actually set up for it.
 
 - Never delete photos or the three-polaroid section (content:offset, below "What working together can look like") from the homepage. Ellis may change the photos and captions inside the polaroids, and may prune text boxes, but the polaroid section stays unless she explicitly says to remove it.
