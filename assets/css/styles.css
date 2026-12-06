@@ -3256,12 +3256,33 @@ main .approach-section.ap.about-intro .container > p.ap__body.about-intro__pull 
 .about-train span + span { margin-top: 6px; }
 .about-quotes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 36px); margin-top: 36px; }
 .about-quote { position: relative; margin: 0; background: #fff; border-radius: 16px; padding: 40px 36px 30px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 22px rgba(28,88,84,.07); }
-.about-quote::before { content: ""; position: absolute; top: 22px; right: 24px; width: 22px; height: 22px; transform: rotate(45deg) scale(1.1); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E2B43C' d='M23.25 0.75 C14.84 9.95 14.20 13.71 23.25 23.25 C13.57 14.35 10.04 14.93 0.75 23.25 C9.07 13.96 9.65 10.43 0.75 0.75 C10.29 9.80 14.05 9.16 23.25 0.75Z'/%3E%3C/svg%3E") center/contain no-repeat; }
+.about-quote::before { content: ""; position: absolute; top: 22px; right: 24px; width: 22px; height: 22px; transform: scale(1.1); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E2B43C' d='M23.25 0.75 C14.84 9.95 14.20 13.71 23.25 23.25 C13.57 14.35 10.04 14.93 0.75 23.25 C9.07 13.96 9.65 10.43 0.75 0.75 C10.29 9.80 14.05 9.16 23.25 0.75Z'/%3E%3C/svg%3E") center/contain no-repeat; }
 .about-quote blockquote { margin: 0; }
 .about-quote blockquote p { font-family: var(--font-display); font-size: clamp(1.6rem, 1.2rem + 1.1vw, 2.25rem); line-height: 1.25; color: #1C5854; margin: 0; max-width: none; }
 .about-quote figcaption { margin-top: 18px; font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #BA4A22; }
 .about-personal .container { max-width: 44rem; text-align: center; }
-.about-personal .container::before { content: ""; display: block; width: 26px; height: 26px; margin: 0 auto 28px; transform: rotate(45deg) scale(1.1); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E2B43C' d='M23.25 0.75 C14.84 9.95 14.20 13.71 23.25 23.25 C13.57 14.35 10.04 14.93 0.75 23.25 C9.07 13.96 9.65 10.43 0.75 0.75 C10.29 9.80 14.05 9.16 23.25 0.75Z'/%3E%3C/svg%3E") center/contain no-repeat; }
+.about-personal .container::before { content: ""; display: block; width: 26px; height: 26px; margin: 0 auto 28px; transform: scale(1.1); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E2B43C' d='M23.25 0.75 C14.84 9.95 14.20 13.71 23.25 23.25 C13.57 14.35 10.04 14.93 0.75 23.25 C9.07 13.96 9.65 10.43 0.75 0.75 C10.29 9.80 14.05 9.16 23.25 0.75Z'/%3E%3C/svg%3E") center/contain no-repeat; }
 .about-personal p { font-size: 1.1875rem; line-height: 1.7; color: var(--color-text); margin: 0 auto; }
 .about-personal p.about-personal__last { font-family: var(--font-display); font-style: italic; font-size: clamp(1.35rem, 1.15rem + .6vw, 1.65rem); line-height: 1.4; color: #1C5854; margin-top: 24px; }
 @media (max-width: 860px) { .about-quotes { grid-template-columns: 1fr; } .about-quote { padding: 34px 26px 24px; } }
+
+/* ===== Sparks (Dec 6): sideways logo star everywhere; longer glow, replays each time it scrolls into view ===== */
+.bp-sig__spark--big   { right: calc(-.3em - 5px); }
+.bp-sig__spark--small { right: calc(-.52em - 5px); }
+.bp-sig.is-lit .bp-sig__spark--big   { animation: bpSigPop 3.6s cubic-bezier(.2,.9,.3,1) .15s forwards; }
+.bp-sig.is-lit .bp-sig__spark--small { animation: bpSigPop 3.6s cubic-bezier(.2,.9,.3,1) .55s forwards; }
+@keyframes bpSigPop {
+  0%   { opacity: 0; transform: scale(0) rotate(-30deg); filter: drop-shadow(0 0 0 rgba(226,180,60,0)); }
+  14%  { opacity: 1; transform: scale(1.35) rotate(8deg); filter: drop-shadow(0 0 8px rgba(226,180,60,.95)) drop-shadow(0 0 18px rgba(226,180,60,.5)); }
+  28%  { opacity: 1; transform: scale(1) rotate(0); filter: drop-shadow(0 0 8px rgba(226,180,60,.95)) drop-shadow(0 0 18px rgba(226,180,60,.5)); }
+  65%  { opacity: 1; transform: scale(1) rotate(0); filter: drop-shadow(0 0 6px rgba(226,180,60,.8)) drop-shadow(0 0 14px rgba(226,180,60,.4)); }
+  100% { opacity: 1; transform: scale(1) rotate(0); filter: drop-shadow(0 0 2px rgba(226,180,60,.35)); }
+}
+.bp-voices__spark.is-lit { animation: bpSpark 3.4s ease-out 1; }
+@keyframes bpSpark {
+  0%   { transform: scale(1);    filter: drop-shadow(0 0 0 rgba(226,180,60,0)); }
+  18%  { transform: scale(1.18); filter: drop-shadow(0 0 10px rgba(226,180,60,.85)) drop-shadow(0 0 22px rgba(226,180,60,.45)); }
+  60%  { transform: scale(1.08); filter: drop-shadow(0 0 8px rgba(226,180,60,.75)) drop-shadow(0 0 18px rgba(226,180,60,.4)); }
+  100% { transform: scale(1);    filter: drop-shadow(0 0 0 rgba(226,180,60,0)); }
+}
+@media (prefers-reduced-motion: reduce) { .bp-voices__spark.is-lit, .bp-sig.is-lit .bp-sig__spark--big, .bp-sig.is-lit .bp-sig__spark--small { animation: none; } }

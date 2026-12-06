@@ -67,25 +67,29 @@
   dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); }); });
 })();
 
-/* Light the spark once, the first time the quotes scroll into view. */
+/* Light the spark each time the quotes scroll into view (resets once fully out of view). */
 (function () {
   var spark = document.querySelector('.bp-voices__spark');
   if (!spark || !('IntersectionObserver' in window)) return;
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
-      if (e.isIntersecting) { spark.classList.add('is-lit'); io.disconnect(); }
+      if (e.intersectionRatio >= 0.59) { spark.classList.add('is-lit'); }
+      else if (e.intersectionRatio === 0) { spark.classList.remove('is-lit'); }
     });
-  }, { threshold: 0.6 });
+  }, { threshold: [0, 0.6] });
   io.observe(spark);
 })();
 
-/* Footer signature sparks: pop in once, the first time the footer is seen. */
+/* Footer signature sparks: pop in each time the footer scrolls into view (reset once fully out of view). */
 (function () {
   var sig = document.querySelector('.bp-sig');
   if (!sig) return;
   if (!('IntersectionObserver' in window)) { sig.classList.add('is-lit'); return; }
   var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (e.isIntersecting) { sig.classList.add('is-lit'); io.disconnect(); } });
-  }, { threshold: 0.8 });
+    entries.forEach(function (e) {
+      if (e.intersectionRatio >= 0.79) { sig.classList.add('is-lit'); }
+      else if (e.intersectionRatio === 0) { sig.classList.remove('is-lit'); }
+    });
+  }, { threshold: [0, 0.8] });
   io.observe(sig);
 })();
