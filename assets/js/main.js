@@ -93,3 +93,23 @@
   }, { threshold: [0, 0.8] });
   io.observe(sig);
 })();
+
+/* External links (Dec 7): every link to another website opens in a new tab,
+   with a hidden note for screen readers. Same-site, email, and phone links stay as they are. */
+(function () {
+  var links = document.querySelectorAll('a[href^="http"]');
+  for (var i = 0; i < links.length; i++) {
+    var a = links[i];
+    if (a.hostname === window.location.hostname) continue;
+    a.target = '_blank';
+    var rel = (a.getAttribute('rel') || '').split(/\s+/);
+    if (rel.indexOf('noopener') < 0) rel.push('noopener');
+    a.setAttribute('rel', rel.join(' ').trim());
+    if (!a.querySelector('.visually-hidden')) {
+      var s = document.createElement('span');
+      s.className = 'visually-hidden';
+      s.textContent = ' (opens in a new tab)';
+      a.appendChild(s);
+    }
+  }
+})();
