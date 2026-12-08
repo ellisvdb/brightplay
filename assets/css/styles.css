@@ -3295,3 +3295,13 @@ main .approach-section.ap.about-intro .container > p.ap__body.about-intro__pull 
 .bp-map__title { font-family: var(--font-display); font-style: italic; font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); line-height: 1.2; color: var(--teal-section, #1C5854); }
 .bp-map__where { margin-top: 10px; font-size: 1.0625rem; font-weight: 700; color: var(--color-text); }
 .bp-map__note { margin-top: 6px; font-size: 1.0625rem; color: var(--color-text); }
+
+/* ===== About: colleague quotes (Dec 7) ===== */
+.about-quotes--pro { grid-template-columns: repeat(3, 1fr); }
+.about-quote--pro { padding: 40px 30px 28px; display: flex; flex-direction: column; }
+.about-quote--pro blockquote { flex: 1; }
+.about-quote--pro blockquote p { font-style: italic; font-size: clamp(1.15rem, 1.05rem + .35vw, 1.35rem); line-height: 1.5; color: var(--color-text); }
+.about-quote--pro figcaption { margin-top: 22px; letter-spacing: normal; text-transform: none; font-weight: 400; color: var(--color-text); font-size: 1rem; }
+.about-quote--pro figcaption strong { display: block; font-size: 1.0625rem; color: #1C5854; }
+.about-quote--pro figcaption span { display: block; color: #5b6166; }
+@media (max-width: 1080px) { .about-quotes--pro { grid-template-columns: 1fr; } }
