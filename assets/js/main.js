@@ -113,3 +113,28 @@
     }
   }
 })();
+
+/* Underdrawing reveal (Dec 8): as a [data-uq] quote rises up the screen, an "infrared scan"
+   pans left to right and clears the painted surface; scrolling back restores the paint. */
+(function () {
+  var els = [].slice.call(document.querySelectorAll('[data-uq]'));
+  if (!els.length) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ticking = false;
+  function upd() {
+    ticking = false;
+    var vh = window.innerHeight;
+    els.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      var p = (vh * 0.85 - (r.top + r.height / 2)) / (vh * 0.45);
+      p = Math.max(0, Math.min(1, p));
+      el.style.setProperty('--scan', (p * 112 - 12).toFixed(1) + '%');
+      el.style.setProperty('--beam', (p > 0 && p < 1) ? 1 : 0);
+      el.style.setProperty('--lbl', (1 - p).toFixed(2));
+    });
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  upd();
+})();
