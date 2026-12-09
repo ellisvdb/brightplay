@@ -3364,14 +3364,14 @@ main .approach-section.ap .container > p.about-big { font-family: var(--font-dis
 .uq { padding: 0; min-height: clamp(220px, 30vw, 300px); background: #222; border-radius: 18px; }
 .uq__surface, .uq__under { position: absolute; inset: 0; margin: 0; padding: 28px 32px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .uq__surface { z-index: 1; min-height: 0;
-  background: url("../images/about/irr-valley-surface.jpg") center 58% / cover no-repeat;
+  background: url("../images/about/irr-valley-surface-v2.jpg") center 58% / cover no-repeat;
   font-family: var(--font-display); font-style: normal; font-weight: 700; color: #fff;
   font-size: clamp(1.9rem, 1.4rem + 2vw, 3.1rem); line-height: 1.1; letter-spacing: -.01em;
   text-shadow: 0 2px 4px rgba(0,0,0,.45), 0 4px 22px rgba(0,0,0,.55);
   -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent var(--scan, -12%), #000 calc(var(--scan, -12%) + .5%));
           mask-image: linear-gradient(90deg, transparent 0, transparent var(--scan, -12%), #000 calc(var(--scan, -12%) + .5%)); }
 .uq__under { z-index: 0;
-  background: url("../images/about/irr-valley-infrared.jpg") center 58% / cover no-repeat;
+  background: url("../images/about/irr-valley-infrared-v2.jpg") center 58% / cover no-repeat;
   font-family: 'Gloria Hallelujah', cursive; font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2rem); line-height: 1.45;
   color: #111; text-shadow: 0 0 1px rgba(0,0,0,.7), 1px 1px 2px rgba(0,0,0,.25); }
 .uq__under p { margin: 0; }
